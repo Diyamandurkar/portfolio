@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diya Mandurkar | Architect & Interior Designer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- New Interactive Background -->
+  <canvas id="creative-background"></canvas>
+
+  <div class="container">
+    <!-- Header & Hero Section -->
+    <header class="hero">
+      <nav class="hero__nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="hero__content">
+        <h1 class="hero__name">Diya Mandurkar</h1>
+        <p class="hero__tagline">Architect & Interior Designer</p>
+      </div>
+      <div class="hero__scroll">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Project Filter Bar -->
+      <section id="projects" class="project-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Architecture">Architecture</button>
+        <button class="filter-btn" data-filter="Interiors">Interiors</button>
+      </section>
+
+      <!-- Main Project Grid (Masonry) -->
+      <section id="project-grid" class="project-grid"></section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="about-content">
+          <img src="https://placehold.co/400x500/b85c38/fdfcf9?text=Her+Photo" alt="Portrait of Her Name Here" class="about-photo">
+          <div class="about-text">
+            <h2>Designing spaces that tell a story.</h2>
+            <p>Hello! I'm [Her Name Here], an architect and interior designer passionate about creating spaces that are not only beautiful but functional and sustainable. I believe that good design lives in the details—the play of light, the texture of a material, and the seamless flow from one room to the next.</p>
+            <p>My work focuses on clean lines, natural materials, and a warm minimalism that turns a house into a home, or a building into a landmark.</p>
+            <div class="about-skills">
+              <span>AutoCAD</span>
+              <span>SketchUp</span>
+              <span>V-Ray</span>
+              <span>Revit</span>
+              <span>Photoshop</span>
+              <span>Illustrator</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <h2>Let's build something beautiful.</h2>
+        <p>Have a project in mind? I'd love to hear about it.</p>
+        <a href="mailto:her-email@example.com" class="contact-button">Get In Touch</a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+      </div>
+      <p>© 2024 [Her Name Here]. All rights reserved.</p>
+    </footer>
+
+  </div> <!-- End .container -->
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="modal-close" aria-label="Close project">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+      </button>
+
+      <div class="modal__content">
+        <div class="modal__header">
+          <div class="modal__info-left">
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+          </div>
+          <div class="modal__info-right">
+            <h4>Project Details</h4>
+            <ul id="modal-details-list" class="modal__details-list">
+              <!-- JS will populate these -->
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Gallery of images will be injected here by JS -->
+        <div id="modal-gallery" class="modal-gallery"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Close image">×</button>
+    <img id="lightbox-img" alt="Enlarged project image">
+  </div>
+
+  <script src="script.js"></script>
+  <script src="background.js"></script>
+</body>
+</html>

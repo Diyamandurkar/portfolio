@@ -1,0 +1,84 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "title": "The Atrium House",
+      "category": "Architecture",
+      "description": "A private residence designed around a central, light-filled atrium. The project emphasizes natural materials and a seamless connection between indoor and outdoor living spaces.",
+      "thumbnail": "https://placehold.co/600x800/e0dcd5/33312e?text=Atrium+House",
+      "details": {
+        "location": "Alibag, Maharashtra",
+        "area": "4,500 sq ft",
+        "duration": "18 Months",
+        "status": "Completed 2023",
+        "software": ["AutoCAD", "SketchUp", "V-Ray", "Photoshop"],
+        "scope": ["Full Architectural Design", "Construction Drawings", "Site Supervision"]
+      },
+      "gallery": [
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+1",
+        "https://placehold.co/800x1200/e0dcd5/33312e?text=Gallery+Image+2",
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+3",
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+4"
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Minimalist Loft",
+      "category": "Interiors",
+      "description": "A complete interior overhaul for an urban loft apartment. The design uses a restrained color palette, custom millwork, and curated furniture to create a serene and sophisticated home.",
+      "thumbnail": "https://placehold.co/600x600/e0dcd5/33312e?text=Minimalist+Loft",
+      "details": {
+        "location": "Lower Parel, Mumbai",
+        "area": "1,200 sq ft",
+        "duration": "6 Months",
+        "status": "Completed 2024",
+        "software": ["SketchUp", "AutoCAD", "Photoshop"],
+        "scope": ["Interior Design", "Custom Furniture", "Styling"]
+      },
+      "gallery": [
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+1",
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+2"
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Terra Cafe",
+      "category": "Interiors",
+      "description": "Branding and interior design for a farm-to-table cafe. The space features exposed brick, terracotta tiles, and abundant greenery to reflect the brand's earthy ethos.",
+      "thumbnail": "https://placehold.co/600x750/e0dcd5/33312e?text=Terra+Cafe",
+      "details": {
+        "location": "Bandra, Mumbai",
+        "area": "900 sq ft",
+        "duration": "4 Months",
+        "status": "Completed 2023",
+        "software": ["SketchUp", "Illustrator", "Photoshop"],
+        "scope": ["Concept & Branding", "Interior Design", "Custom Lighting"]
+      },
+      "gallery": [
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+1",
+        "https://placehold.co/800x1200/e0dcd5/33312e?text=Gallery+Image+2",
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+3"
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Coastal Residence",
+      "category": "Architecture",
+      "description": "A modern family home situated on a cliffside, designed to maximize ocean views while remaining sheltered from the elements. The form is a simple, robust response to a stunning landscape.",
+      "thumbnail": "https://placehold.co/600x400/e0dcd5/33312e?text=Coastal+Residence",
+      "details": {
+        "location": "Goa, India",
+        "area": "3,200 sq ft",
+        "duration": "14 Months",
+        "status": "Completed 2024",
+        "software": ["Revit", "V-Ray", "AutoCAD"],
+        "scope": ["Full Architectural Design", "Landscape Integration"]
+      },
+      "gallery": [
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+1",
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+2",
+        "https://placehold.co/1200x800/e0dcd5/33312e?text=Gallery+Image+3"
+      ]
+    }
+  ]
+}
